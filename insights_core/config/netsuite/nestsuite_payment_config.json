@@ -18,15 +18,7 @@
       "incremental_date_key": "t.lastmodifieddate",
       "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name, t.total, c.id AS customer_id, t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id WHERE t.type = 'CustRfnd'"
     },
-    {
-      "source_table": "transaction",
-      "target_table": "netsuite_credit_memos",
-      "merge_keys": [
-        "id"
-      ],
-      "incremental_date_key": "t.lastmodifieddate",
-      "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name, t.total, c.id AS customer_id, t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id WHERE t.type = 'CustCred'"
-    },
+    
     {
       "source_table": "transaction",
       "target_table": "netsuite_journal_entries",
