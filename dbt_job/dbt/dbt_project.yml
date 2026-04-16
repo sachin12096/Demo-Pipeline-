@@ -1,0 +1,21 @@
+name: conexiant
+profile: "{{ env_var('DBT_ENV', 'local') }}"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+
+models:
+  +file_format: delta
+
+  silver:
+    +materialized: table
+    +incremental_strategy: merge
+    +on_schema_change: append_new_columns
+
+  gold:
+    +materialized: table

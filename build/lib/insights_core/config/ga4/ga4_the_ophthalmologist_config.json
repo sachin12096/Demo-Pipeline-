@@ -1,0 +1,20 @@
+{
+    "accounts": {
+        "The Ophthalmologist": {
+            "account_id": "42900502",
+            "properties": {
+                "347306373": {
+                    "property_name": "The Ophthalmologist - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "The Ophthalmologist",
+                            "url_pattern": "",
+                            "measurement_id": "G-K7J76QCHG2"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

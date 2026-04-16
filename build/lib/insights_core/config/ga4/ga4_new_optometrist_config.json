@@ -1,0 +1,20 @@
+{
+    "accounts": {
+        "The New Optometrist": {
+            "account_id": "251181348",
+            "properties": {
+                "345310831": {
+                    "property_name": "The New Optometrist - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "The New Optometrist - Prior to 5/1/25",
+                            "url_pattern": "",
+                            "measurement_id": "G-W7T3PH1HTL"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

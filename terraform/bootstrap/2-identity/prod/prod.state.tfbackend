@@ -1,0 +1,7 @@
+resource_group_name  = "insight360-prod-eus2-shared-rg"        # from bootstrap
+storage_account_name = "tfstateprodeus2sa"                     # from bootstrap
+container_name       = "tfstate-identity"                      # from bootstrap
+key                  = "identity.tfstate"
+subscription_id      = "ba05e776-0fa7-4531-945d-4b5813d1a37d"
+tenant_id            = "555c5f0e-96a4-4ff9-a638-069d8fc44f48"
+use_azuread_auth     = "true"

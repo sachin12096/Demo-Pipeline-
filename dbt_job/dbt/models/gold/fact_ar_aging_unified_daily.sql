@@ -1,0 +1,69 @@
+{{
+  config(
+    materialized='table'
+  )
+}}
+
+SELECT
+    snapshotDate,
+    recordType,
+    transactionType,
+    invoiceId,
+    transactionId,
+    transactionNumber,
+    transactionDate,
+    dueDate,
+    customerName,
+    customerId,
+    transactionTotal,
+    appliedAmountAsOfDate,
+    amount,
+    agingDays,
+    agingBucket,
+    isOpenFlag,
+    isPastDueFlag,
+    appliedStatus,
+    opportunityId,
+    opportunityName,
+    opportunityStage,
+    campaignId,
+    campaignName,
+    advertiserId,
+    advertiserName,
+    advertiserCountry,
+    salesRepId,
+    salesRepName
+FROM {{ ref('fact_ar_invoice_aging_daily') }}
+
+UNION ALL
+
+SELECT
+    snapshotDate,
+    recordType,
+    transactionType,
+    invoiceId,
+    transactionId,
+    transactionNumber,
+    transactionDate,
+    dueDate,
+    customerName,
+    customerId,
+    transactionTotal,
+    appliedAmountAsOfDate,
+    amount,
+    agingDays,
+    agingBucket,
+    isOpenFlag,
+    isPastDueFlag,
+    appliedStatus,
+    opportunityId,
+    opportunityName,
+    opportunityStage,
+    campaignId,
+    campaignName,
+    advertiserId,
+    advertiserName,
+    advertiserCountry,
+    salesRepId,
+    salesRepName
+FROM {{ ref('fact_ar_other_transaction_aging_daily') }}

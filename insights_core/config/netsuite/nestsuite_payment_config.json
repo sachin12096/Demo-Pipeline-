@@ -1,0 +1,160 @@
+{
+  "jobs": [
+    {
+      "source_table": "transaction",
+      "target_table": "netsuite_payments",
+      "merge_keys": [
+        "id"
+      ],
+      "incremental_date_key": "t.lastmodifieddate",
+      "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name, t.total, c.id AS customer_id, t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id WHERE t.type = 'CustPymt'"
+    },
+    {
+      "source_table": "transaction",
+      "target_table": "netsuite_customer_refunds",
+      "merge_keys": [
+        "id"
+      ],
+      "incremental_date_key": "t.lastmodifieddate",
+      "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name, t.total, c.id AS customer_id, t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id WHERE t.type = 'CustRfnd'"
+    },
+    {
+      "source_table": "transaction",
+      "target_table": "netsuite_credit_memos",
+      "merge_keys": [
+        "id"
+      ],
+      "incremental_date_key": "t.lastmodifieddate",
+      "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name, t.total, c.id AS customer_id, t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id WHERE t.type = 'CustCred'"
+    },
+    {
+      "source_table": "transaction",
+      "target_table": "netsuite_journal_entries",
+      "merge_keys": [
+        "id"
+      ],
+      "incremental_date_key": "t.lastmodifieddate",
+      "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name,  COALESCE(t.total,t.foreigntotal,SUM(CASE WHEN tl.netamount > 0 THEN tl.netamount ELSE 0 END)) AS total, c.id AS customer_id, t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id LEFT JOIN transactionline tl ON tl.transaction = t.id WHERE t.type = 'Journal'",
+      "group_by": [
+        "t.id",
+        "t.tranid",
+        "t.trandate",
+        "t.type",
+        "BUILTIN.DF(t.type)",
+        "t.total",
+        "t.foreigntotal",
+        "c.id",
+        "t.memo"
+      ]
+    },
+    {
+      "source_table": "transaction",
+      "target_table": "netsuite_deposits",
+      "merge_keys": [
+        "id"
+      ],
+      "incremental_date_key": "t.lastmodifieddate",
+      "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name, t.total, c.id AS customer,  t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id WHERE t.type = 'Deposit'"
+    },
+    {
+      "source_table": "transaction",
+      "target_table": "netsuite_invoices",
+      "merge_keys": [
+        "id"
+      ],
+      "incremental_date_key": "t.lastmodifieddate",
+      "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name, t.total, t.duedate, t.custbody_ss_external_id, c.id AS customer_id, t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id WHERE t.type = 'CustInvc'"
+    },
+    {
+      "source_table": "NextTransactionLineLink",
+      "target_table": "netsuite_invoice_transaction_links",
+      "merge_keys": [
+        "applying_transaction_date",
+        "applying_transaction_id",
+        "applying_transaction_number",
+        "applying_transaction_total",
+        "applying_transaction_type",
+        "applying_transaction_type_name",
+        "customer_id",
+        "invoice_date",
+        "invoice_id",
+        "invoice_number",
+        "nextdoc",
+        "nextline",
+        "previousdoc",
+        "previousline",
+        "linktype"
+      ],
+      "incremental_date_key": "L.lastmodifieddate",
+      "order_by": [
+        "L.nextdoc",
+        "L.nextline",
+        "L.previousdoc",
+        "L.previousline",
+        "L.linktype"
+      ],
+      "query": "SELECT L.nextdoc AS nextdoc, L.nextline AS nextline, L.previousdoc AS previousdoc, L.previousline AS previousline, L.linktype AS linktype, P.id AS applying_transaction_id, P.tranid AS applying_transaction_number, P.type AS applying_transaction_type, BUILTIN.DF(P.type) AS applying_transaction_type_name, P.trandate AS applying_transaction_date, P.total AS applying_transaction_total, c.id AS customer_id, I.id AS invoice_id, I.tranid AS invoice_number, I.trandate AS invoice_date, L.foreignamount AS amount_applied_to_invoice, L.discount AS discount FROM NextTransactionLineLink L INNER JOIN transaction P ON P.id = L.nextdoc INNER JOIN transaction I ON I.id = L.previousdoc LEFT JOIN customer C ON P.entity = C.id WHERE I.type = 'CustInvc'"
+    },
+    {
+      "source_table": "account",
+      "target_table": "netsuite_accounts",
+      "merge_keys": [
+        "id"
+      ],
+      "incremental_date_key": "lastmodifieddate",
+      "order_by": [
+        "id"
+      ],
+      "query": "SELECT * FROM account"
+    },
+    {
+      "source_table": "transactionaccountingline",
+      "target_table": "netsuite_transaction_accounting_lines",
+      "merge_keys": [
+        "transaction",
+        "transactionline"
+      ],
+      "incremental_date_key": "t.lastmodifieddate",
+      "query": "SELECT tal.*, t.tranid, t.trandate, t.type, BUILTIN.DF(t.type) AS transaction_type_name FROM transactionaccountingline tal INNER JOIN transaction t ON t.id = tal.transaction"
+    },
+    {
+      "source_table": "transaction",
+      "target_table": "netsuite_deposit_applications",
+      "merge_keys": [
+        "id"
+      ],
+      "incremental_date_key": "t.lastmodifieddate",
+      "query": "SELECT t.id, t.tranid,  t.trandate, t.type, BUILTIN.DF(t.type) AS type_name, t.total, c.id AS customer_id, t.memo FROM transaction t LEFT JOIN customer c ON t.entity = c.id WHERE t.type = 'DepAppl'"
+    },
+    {
+      "source_table": "PreviousTransactionLineLink",
+      "target_table": "netsuite_previous_transaction_line_links",
+      "merge_keys": [
+        "previous_doc_id",
+        "next_doc_id"
+      ],
+      "order_by": [
+        "Prev.trandate",
+        "Prev.tranid",
+        "NextTxn.tranid"
+      ],
+      "incremental_date_key": "L.lastmodifieddate",
+      "query": "SELECT\n        'PreviousTransactionLineLink' AS link_direction,\n        L.PreviousDoc AS previous_doc_id,\n        L.NextDoc AS next_doc_id,\n        COALESCE(L.ForeignAmount, 0) AS link_amount,\n\n        Prev.id AS previous_transaction_id,\n        Prev.tranid AS previous_transaction_number,\n        Prev.type AS previous_transaction_type,\n        BUILTIN.DF(Prev.type) AS previous_transaction_type_name,\n        Prev.trandate AS previous_transaction_date,\n        Prev.entity AS previous_entity_id,\n        BUILTIN.DF(Prev.entity) AS previous_entity_name,\n        Prev.subsidiary AS previous_subsidiary_id,\n        BUILTIN.DF(Prev.subsidiary) AS previous_subsidiary_name,\n        Prev.currency AS previous_currency_id,\n        BUILTIN.DF(Prev.currency) AS previous_currency_name,\n        Prev.postingperiod AS previous_posting_period_id,\n        BUILTIN.DF(Prev.postingperiod) AS previous_posting_period_name,\n        Prev.status AS previous_status,\n        BUILTIN.DF(Prev.status) AS previous_status_name,\n        COALESCE(Prev.total, Prev.foreigntotal, 0) AS previous_total,\n\n        NextTxn.id AS next_transaction_id,\n        NextTxn.tranid AS next_transaction_number,\n        NextTxn.type AS next_transaction_type,\n        BUILTIN.DF(NextTxn.type) AS next_transaction_type_name,\n        NextTxn.trandate AS next_transaction_date,\n        NextTxn.entity AS next_entity_id,\n        BUILTIN.DF(NextTxn.entity) AS next_entity_name,\n        NextTxn.subsidiary AS next_subsidiary_id,\n        BUILTIN.DF(NextTxn.subsidiary) AS next_subsidiary_name,\n        NextTxn.currency AS next_currency_id,\n        BUILTIN.DF(NextTxn.currency) AS next_currency_name,\n        NextTxn.postingperiod AS next_posting_period_id,\n        BUILTIN.DF(NextTxn.postingperiod) AS next_posting_period_name,\n        NextTxn.status AS next_status,\n        BUILTIN.DF(NextTxn.status) AS next_status_name,\n        COALESCE(NextTxn.total, NextTxn.foreigntotal, 0) AS next_total\n      FROM PreviousTransactionLineLink L\n      INNER JOIN transaction Prev ON Prev.id = L.PreviousDoc\n      INNER JOIN transaction NextTxn ON NextTxn.id = L.NextDoc"
+    },
+    {
+      "source_table": "NextTransactionLineLink",
+      "target_table": "netsuite_next_transaction_line_links",
+      "merge_keys": [
+        "previous_doc_id",
+        "next_doc_id"
+      ],
+      "order_by": [
+        "Prev.trandate",
+        "Prev.tranid",
+        "NextTxn.tranid"
+      ],
+      "incremental_date_key": "L.lastmodifieddate",
+      "query": "SELECT\n        'NextTransactionLineLink' AS link_direction,\n        L.PreviousDoc AS previous_doc_id,\n        L.NextDoc AS next_doc_id,\n        COALESCE(L.ForeignAmount, 0) AS link_amount,\n\n        Prev.id AS previous_transaction_id,\n        Prev.tranid AS previous_transaction_number,\n        Prev.type AS previous_transaction_type,\n        BUILTIN.DF(Prev.type) AS previous_transaction_type_name,\n        Prev.trandate AS previous_transaction_date,\n        Prev.entity AS previous_entity_id,\n        BUILTIN.DF(Prev.entity) AS previous_entity_name,\n        Prev.subsidiary AS previous_subsidiary_id,\n        BUILTIN.DF(Prev.subsidiary) AS previous_subsidiary_name,\n        Prev.currency AS previous_currency_id,\n        BUILTIN.DF(Prev.currency) AS previous_currency_name,\n        Prev.postingperiod AS previous_posting_period_id,\n        BUILTIN.DF(Prev.postingperiod) AS previous_posting_period_name,\n        Prev.status AS previous_status,\n        BUILTIN.DF(Prev.status) AS previous_status_name,\n        COALESCE(Prev.total, Prev.foreigntotal, 0) AS previous_total,\n\n        NextTxn.id AS next_transaction_id,\n        NextTxn.tranid AS next_transaction_number,\n        NextTxn.type AS next_transaction_type,\n        BUILTIN.DF(NextTxn.type) AS next_transaction_type_name,\n        NextTxn.trandate AS next_transaction_date,\n        NextTxn.entity AS next_entity_id,\n        BUILTIN.DF(NextTxn.entity) AS next_entity_name,\n        NextTxn.subsidiary AS next_subsidiary_id,\n        BUILTIN.DF(NextTxn.subsidiary) AS next_subsidiary_name,\n        NextTxn.currency AS next_currency_id,\n        BUILTIN.DF(NextTxn.currency) AS next_currency_name,\n        NextTxn.postingperiod AS next_posting_period_id,\n        BUILTIN.DF(NextTxn.postingperiod) AS next_posting_period_name,\n        NextTxn.status AS next_status,\n        BUILTIN.DF(NextTxn.status) AS next_status_name,\n        COALESCE(NextTxn.total, NextTxn.foreigntotal, 0) AS next_total\n      FROM NextTransactionLineLink L\n      INNER JOIN transaction Prev ON Prev.id = L.PreviousDoc\n      INNER JOIN transaction NextTxn ON NextTxn.id = L.NextDoc"
+    }
+  ]
+}

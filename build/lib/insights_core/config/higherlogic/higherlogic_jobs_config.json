@@ -1,0 +1,138 @@
+{
+    "jobs": [
+        {
+            "source_dir": "/lakehouse/default/Files/data/higherlogic-data/click-exports/before-7-8-25",
+            "target_table": "higherlogic_click_exports",
+            "merge_keys": [
+                "Account",
+                "MessageID",
+                "MessageName",
+                "MessageCreated",
+                "UserEmail",
+                "URL"
+            ],
+            "header": true,
+            "delimiter": ",",
+            "infer_schema": false,
+            "schema": [
+                {
+                    "name": "MessageID",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "MessageName",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "MessageCreated",
+                    "type": "timestamp",
+                    "nullable": false
+                },
+                {
+                    "name": "UserEmail",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "URL",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "GrossClicks",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "NetClicks",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "Account",
+                    "type": "string",
+                    "nullable": false
+                }
+            ]
+        },
+        {
+            "source_dir": "/lakehouse/default/Files/data/higherlogic-data/aggregated",
+            "target_table": "higherlogic_asset_level_aggregated",
+            "merge_keys": [
+                "Account",
+                "MessageID",
+                "MessageName",
+                "MessageCreated",
+                "UserEmail",
+                "URL"
+            ],
+            "header": true,
+            "delimiter": ",",
+            "infer_schema": false,
+            "schema": [
+                {
+                    "name": "AccountName",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "AccountID",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "Message",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "LastSent",
+                    "type": "date",
+                    "nullable": false
+                },
+                {
+                    "name": "Sent",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "Delivered",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "Opened",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "GrossOpened",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "Clicked",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "GrossClicked",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "Bounced",
+                    "type": "int",
+                    "nullable": false
+                },
+                {
+                    "name": "OptOut",
+                    "type": "int",
+                    "nullable": false
+                }
+            ]
+        }
+    ]
+}

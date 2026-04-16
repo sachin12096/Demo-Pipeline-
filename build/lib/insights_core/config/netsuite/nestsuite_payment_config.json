@@ -1,0 +1,13 @@
+{
+    "jobs": [
+        {
+            "source_table": "transaction",
+            "target_table": "netsuite_payment",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate",
+            "query": "SELECT * FROM transaction WHERE type = 'CustPymt'"
+        }
+    ]
+}

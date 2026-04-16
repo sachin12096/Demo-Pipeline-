@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "name": "marketo_emails",
+      "directory": "/marketo/emails",
+      "from_email": "itadmin@conexiant.com",
+      "to_email": "insight360-alerts@conexiant.com",
+      "file_name_re": "^\\d{2}_\\d{2}_\\d{4}_EmailData\\.csv$",
+      "file_name_template": "{mm}_{dd}_{YYYY}_EmailData.csv",
+      "check_subdirs": ["", "processed"],
+      "email_sub": "ALERT: Marketo Email File not Uploaded",
+      "email_message": "<!DOCTYPE html>\n<html>\n  <body style=\"font-family: Arial, sans-serif; font-size: 14px; color: #333; line-height: 1.6;\">\n    <p>Hi,</p>\n\n    <p>The daily upload file is missing.</p>\n\n    <p><strong>Expected file:</strong> <code>{expected_file}</code></p>\n    <p><strong>Directories checked:</strong> <code>{directories_checked}</code></p>\n\n    <p>Please verify the data export process and upload the file.</p>\n\n    <br>\n    <p style=\"color: #555; font-size: 13px;\">\n      --<br>\n      Marketo SFTP Monitoring System\n    </p>\n  </body>\n</html>"
+    },
+    {
+      "name": "marketo_activities",
+      "directory": "/marketo/activities",
+      "from_email": "itadmin@conexiant.com",
+      "to_email": "insight360-alerts@conexiant.com",
+      "file_name_re": "^activities_daily_\\d{2}-\\d{2}-\\d{4}\\.csv$",
+      "file_name_template": "activities_daily_{mm}-{dd}-{YYYY}.csv",
+      "check_subdirs": ["", "processed"],
+      "email_sub": "ALERT: Marketo Activities File not Uploaded",
+      "email_message": "<!DOCTYPE html>\n<html>\n  <body style=\"font-family: Arial, sans-serif; font-size: 14px; color: #333; line-height: 1.6;\">\n    <p>Hi,</p>\n\n    <p>The daily upload file is missing.</p>\n\n    <p><strong>Expected file:</strong> <code>{expected_file}</code></p>\n    <p><strong>Directories checked:</strong> <code>{directories_checked}</code></p>\n\n    <p>Please verify the data export process and upload the file.</p>\n\n    <br>\n    <p style=\"color: #555; font-size: 13px;\">\n      --<br>\n      Marketo SFTP Monitoring System\n    </p>\n  </body>\n</html>"
+    }
+  ]
+}

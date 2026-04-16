@@ -1,0 +1,64 @@
+{
+    "accounts": {
+        "PentaVision UA - Legacy": {
+            "account_id": "1580249",
+            "properties": {
+                "384687966": {
+                    "property_name": "Glaucoma Physician - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Glaucoma Physician",
+                            "url_pattern": "",
+                            "measurement_id": "G-Y84Q8D10F6"
+                        }
+                    ]
+                },
+                "386696207": {
+                    "property_name": "http://www.eyecarebusiness.com - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Eyecare Business",
+                            "url_pattern": "",
+                            "measurement_id": "G-EBT33VZRS9"
+                        }
+                    ]
+                },
+                "386760742": {
+                    "property_name": "http://www.clspectrum.com - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Contact Lens Spectrum",
+                            "url_pattern": "",
+                            "measurement_id": "G-XCP11Y80TB"
+                        }
+                    ]
+                },
+                "385897027": {
+                    "property_name": "Corneal Physician - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Corneal Physician",
+                            "url_pattern": "",
+                            "measurement_id": "G-8SXJ6DF9KM"
+                        }
+                    ]
+                },
+                "386227949": {
+                    "property_name": "Ophthalmic Professional - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Ophthalmic Professional",
+                            "url_pattern": "",
+                            "measurement_id": "G-Q26W49Z7VV"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,195 @@
+{
+  "jobs": [
+    {
+      "source_dir": "/marketo/emails",
+      "name_suffix": "EmailData",
+      "date_format": "mm_dd_yyyy",
+      "target_table": "marketo_emails",
+      "merge_keys": [
+        "email_id"
+      ],
+      "dedup_key": "program_id",
+      "processed_dir": "/marketo/emails/processed",
+      "historical_migration": false,
+      "header": true,
+      "delimiter": ",",
+      "infer_schema": false,
+      "schema": [
+        {
+          "name": "email_id",
+          "type": "int",
+          "nullable": false
+        },
+        {
+          "name": "email_fromName",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "email_fromEmail",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "email_subject",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "email_preHeader",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "email_name",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "email_operational",
+          "type": "boolean",
+          "nullable": false
+        },
+        {
+          "name": "program_id",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "program_name",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "ip_group",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "business_unit",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "content_specialty",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "specific_email_type",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "parent_program",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "delivery_team",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "general_email_type",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "publication_brand",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "list_type",
+          "type": "string",
+          "nullable": false
+        },
+        {
+          "name": "client_branded",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "ab_test",
+          "type": "string",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "source_dir": "/marketo/activities",
+      "name_prefix": "activities_daily",
+      "date_format": "mm-dd-yyyy",
+      "target_table": "marketo_activities",
+      "merge_keys": [
+        "MarketoGUID"
+      ],
+      "processed_dir": "/marketo/activities/processed",
+      "historical_migration": false,
+      "header": true,
+      "delimiter": ",",
+      "infer_schema": false,
+      "flatten_nested_field": "SecondaryAttributes",
+      "nested_fields": [
+        "MailingID",
+        "MailingName",
+        "Subject",
+        "StepID",
+        "StepName",
+        "CampaignID",
+        "CampaignRunID",
+        "TestVariant",
+        "ClientIP",
+        "UserAgent",
+        "IsBotActivity",
+        "BotActivityPattern",
+        "Link",
+        "Category",
+        "Details",
+        "Platform",
+        "IsMobileDevice",
+        "Device",
+        "ChoiceNumber",
+        "Browser"
+      ],
+      "schema": [
+        {
+          "name": "Activity Date",
+          "type": "timestamp",
+          "nullable": true
+        },
+        {
+          "name": "Activity Type ID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "Lead ID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "Attribute Value",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Attribute ID",
+          "type": "int",
+          "nullable": true
+        },
+        {
+          "name": "Secondary Attributes",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Marketo GUID",
+          "type": "string",
+          "nullable": false
+        }
+      ]
+    }
+  ]
+}

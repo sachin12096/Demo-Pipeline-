@@ -1,0 +1,4 @@
+artifacts
+logs
+target
+dbt/.user.yml

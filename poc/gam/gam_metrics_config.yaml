@@ -1,0 +1,35 @@
+gam_config:
+  historical_dimensions:
+    - AD_UNIT_ID
+    - COUNTRY_NAME
+    - CREATIVE_ID
+    - CREATIVE_NAME
+    - CREATIVE_SIZE
+    - DATE
+    - LINE_ITEM_NAME
+    - MONTH_AND_YEAR
+    - PLACEMENT_NAME
+
+  historical_region_dimensions:
+    - REGION_NAME
+    - DATE
+
+  historical_columns:
+    - AD_SERVER_IMPRESSIONS
+    - AD_SERVER_CLICKS
+    - AD_SERVER_WITHOUT_CPD_AVERAGE_ECPM
+    - AD_SERVER_CTR
+    - AD_SERVER_CPM_AND_CPC_REVENUE
+
+  reach_dimensions:
+    - COUNTRY_NAME
+    - LINE_ITEM_NAME
+    - DATE
+    - MONTH_AND_YEAR
+    - ORDER_NAME
+    - PLACEMENT_NAME
+
+  reach_columns:
+    - UNIQUE_REACH
+    - UNIQUE_REACH_IMPRESSIONS
+    - UNIQUE_REACH_FREQUENCY

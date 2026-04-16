@@ -1,0 +1,86 @@
+{
+    "accounts": {
+        "Harborside - Legacy": {
+            "account_id": "15871495",
+            "properties": {
+                "405967595": {
+                    "property_name": "ASCO Web Traffic Consolidated - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "ASCOpost.com",
+                            "url_pattern": "",
+                            "measurement_id": "G-5DZ4KYX7ZT"
+                        }
+                    ]
+                },
+                "372896920": {
+                    "property_name": "conversations.advancedpractitioner.com - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "conversations.advancedpractitioner.com",
+                            "url_pattern": "",
+                            "measurement_id": "G-TS4JF51EBX"
+                        }
+                    ]
+                },
+                "372939769": {
+                    "property_name": "caseseries.advancedpractitioner.com/ - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "caseseries.advancedpractitioner.com",
+                            "url_pattern": "",
+                            "measurement_id": "G-56J5DGPG36"
+                        }
+                    ]
+                },
+                "372945802": {
+                    "property_name": "updates2.advancedpractitioner.org - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "updates2.advancedpractitioner.com",
+                            "url_pattern": "",
+                            "measurement_id": "G-FEY6XVDW57"
+                        }
+                    ]
+                },
+                "382238794": {
+                    "property_name": "videos.advancedpractitioner.com - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "videos.advancedpractitioner.com",
+                            "url_pattern": "",
+                            "measurement_id": "G-2P1MZ835P0"
+                        }
+                    ]
+                },
+                "260256328": {
+                    "property_name": "JADPRO Resource Center",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "resources.advancedpractitioner.com",
+                            "url_pattern": "",
+                            "measurement_id": "G-BB4TMB6HBR"
+                        }
+                    ]
+                },
+                "372905889": {
+                    "property_name": "QuizPlatform v2 - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "oncgenius.com",
+                            "url_pattern": "",
+                            "measurement_id": "G-HSKE4ML9LB"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

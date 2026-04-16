@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "source_table": "User",
+      "target_table": "salesforce_user",
+      "merge_keys": [
+        "Id"
+      ],
+      "incremental_date_key": "LastModifiedDate"
+    },
+    {
+      "source_table": "Campaign",
+      "target_table": "salesforce_campaign",
+      "merge_keys": [
+        "Id"
+      ],
+      "incremental_date_key": "LastModifiedDate"
+    },
+    {
+      "source_table": "RecordType",
+      "target_table": "salesforce_record_type",
+      "merge_keys": [
+        "Id"
+      ],
+      "incremental_date_key": "LastModifiedDate"
+    },
+    {
+      "source_table": "Product2",
+      "target_table": "salesforce_product",
+      "merge_keys": [
+        "Id"
+      ],
+      "incremental_date_key": "LastModifiedDate"
+    },
+    {
+      "source_table": "Account",
+      "target_table": "salesforce_account",
+      "merge_keys": [
+        "Id"
+      ],
+      "incremental_date_key": "LastModifiedDate"
+    },
+    {
+      "source_table": "Opportunity",
+      "target_table": "salesforce_opportunity",
+      "merge_keys": [
+        "Id"
+      ],
+      "incremental_date_key": "LastModifiedDate"
+    },
+    {
+      "source_table": "OpportunityLineItem",
+      "target_table": "salesforce_opportunity_line_item",
+      "merge_keys": [
+        "Id"
+      ],
+      "mode": "reconcile_by_parent",
+      "parent_source_table": "Opportunity",
+      "parent_id_field": "Id",
+      "parent_incremental_date_key": "LastModifiedDate",
+      "child_parent_field": "OpportunityId"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+    "jobs": [
+        {
+            "source_table": "contact",
+            "target_table": "netsuite_contact",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate"
+        },
+        {
+            "source_table": "transaction",
+            "target_table": "netsuite_invoice",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate",
+            "query": "SELECT * FROM transaction WHERE type = 'CustInvc'"
+        },
+        {
+            "source_table": "transaction",
+            "target_table": "netsuite_payment",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate",
+            "query": "SELECT * FROM transaction WHERE type = 'CustPymt'"
+        },
+        {
+            "source_table": "transaction",
+            "target_table": "netsuite_invoice_payment_mapping",
+            "merge_keys": [
+                "payment_id"
+            ],
+            "incremental_date_key": "lastmodifieddate",
+            "query": "SELECT P.id AS payment_id, P.tranid AS payment_number, P.trandate AS payment_date, P.total AS payment_total, C.entityid AS customer_name, I.id AS invoice_id, I.tranid AS invoice_number, I.trandate AS invoice_date, L.ForeignAmount AS amount_applied_to_invoice FROM NextTransactionLineLink L INNER JOIN transaction P ON P.id = L.NextDoc INNER JOIN transaction I ON I.id = L.PreviousDoc LEFT JOIN customer C ON P.entity = C.id WHERE P.type = 'CustPymt'"
+        },
+        {
+            "source_table": "transaction",
+            "target_table": "netsuite_sales_order",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate",
+            "query": "SELECT * FROM transaction WHERE type = 'SalesOrd'"
+        },
+        {
+            "source_table": "transactionline",
+            "target_table": "netsuite_transaction_line",
+            "merge_keys": [
+                "uniquekey"
+            ],
+            "incremental_date_key": "linelastmodifieddate"
+        },
+        {
+            "source_table": "item",
+            "target_table": "netsuite_item",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate"
+        },
+        {
+            "source_table": "employee",
+            "target_table": "netsuite_employee",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate"
+        },
+        {
+            "source_table": "vendor",
+            "target_table": "netsuite_vendor",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate"
+        },
+        {
+            "source_table": "customer",
+            "target_table": "netsuite_customer",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate"
+        },
+        {
+            "source_table": "customersubsidiaryrelationship",
+            "target_table": "netsuite_customersubsidiaryrelationship",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate"
+        },
+        {
+            "source_table": "vendorsubsidiaryrelationship",
+            "target_table": "netsuite_vendorsubsidiaryrelationship",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodifieddate"
+        },
+        {
+            "source_table": "customrecord_atlas_proworkbook_strings",
+            "target_table": "netsuite_customrecord_atlas_proworkbook_strings",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_docusign_account_settings",
+            "target_table": "netsuite_customrecord_docusign_account_settings",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_docusign_btn_attr_type",
+            "target_table": "netsuite_customrecord_docusign_btn_attr_type",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_docusign_custom_button",
+            "target_table": "netsuite_customrecord_docusign_custom_button",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_docusign_custom_button_attr",
+            "target_table": "netsuite_customrecord_docusign_custom_button_attr",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_docusign_envelope_status",
+            "target_table": "netsuite_customrecord_docusign_envelope_status",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_docusign_environment",
+            "target_table": "netsuite_customrecord_docusign_environment",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_docusign_record_settings",
+            "target_table": "netsuite_customrecord_docusign_record_settings",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_ds_merge_field",
+            "target_table": "netsuite_customrecord_ds_merge_field",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_engine_sequence",
+            "target_table": "netsuite_customrecord_engine_sequence",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_intrastat_region",
+            "target_table": "netsuite_customrecord_intrastat_region",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_notc",
+            "target_table": "netsuite_customrecord_notc",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_tax_field",
+            "target_table": "netsuite_customrecord_tax_field",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_tax_field_notation",
+            "target_table": "netsuite_customrecord_tax_field_notation",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_tax_form",
+            "target_table": "netsuite_customrecord_tax_form",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_tax_report_map",
+            "target_table": "netsuite_customrecord_tax_report_map",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_tax_report_map_option",
+            "target_table": "netsuite_customrecord_tax_report_map_option",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_tax_template",
+            "target_table": "netsuite_customrecord_tax_template",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_template_attachment",
+            "target_table": "netsuite_customrecord_template_attachment",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_template_content",
+            "target_table": "netsuite_customrecord_template_content",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_transaction_nature",
+            "target_table": "netsuite_customrecord_transaction_nature",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        },
+        {
+            "source_table": "customrecord_trantypelist",
+            "target_table": "netsuite_customrecord_trantypelist",
+            "merge_keys": [
+                "id"
+            ],
+            "incremental_date_key": "lastmodified"
+        }
+    ]
+}

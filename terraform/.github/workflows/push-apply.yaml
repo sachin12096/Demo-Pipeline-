@@ -1,0 +1,39 @@
+name: terraform-apply
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "envs/**"
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  apply-dev:
+    if: contains(github.event.head_commit.message, '[skip-dev]') == false
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+
+      - name: Login to Azure
+        uses: azure/login@v2
+        with:
+          tenant-id:       ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+          client-id:       ${{ secrets.DEV_AZURE_CLIENT_ID }}
+
+      - name: 'Run az commands'
+        run: |
+          az account show
+
+      - name: Init (dev)
+        working-directory: envs/dev
+        run: terraform init -backend-config=dev.state.tfbackend
+
+      - name: Apply
+        working-directory: envs/dev
+        run: terraform apply -input=false -auto-approve

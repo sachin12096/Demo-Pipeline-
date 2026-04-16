@@ -1,0 +1,51 @@
+Matomo Measurable Name,ID,BU,Publication | Brand,Speciality,Notes
+broadcastmed.com,1,Hopsitals and Life Sciences,BroadcastMed,Multiple,"Used as broadcastmed.com primary web analytics (no GA4). This was redirected to conexiant.com on approx 8/7 --- after that, this is being used as just data collection for HLS syndicated clients for use in the Engagement and mDNA dashboards ---- should not need to pull any data from this account after 8/7, as duplicate data is pushed to property ID 207 for conexiant.com video engagement data"
+Conexiant,207,Conexiant,Cardiology,Cardiology,Page Path Begins: conexiant.com/cardiology
+,,Conexiant,Dermatology,Dermatology,Page Path Begins: conexiant.com/dermatology
+,,Conexiant,Endocrinology,Endocrinology,Page Path Begins: conexiant.com/endocrinology
+,,Conexiant,Family Medicine,Family Medicine,Page Path Begins: conexiant.com/family-medicine
+,,Conexiant,Infectious Disease,Infectious Disease,Page Path Begins: conexiant.com/infectious-disease
+,,Conexiant,Gastroenterology,Gastroenterology,Page Path Begins: conexiant.com/gastroenterology
+,,Conexiant,Internal Medicine,Internal Medicine,Page Path Begins: conexiant.com/internal-medicine
+,,Conexiant,Neurology,Neurology,Page Path Begins: conexiant.com/neurology
+,,Conexiant,OBGYN,OBGYN,Page Path Begins: conexiant.com/obgyn
+,,Conexiant,Otolaryngology,Otolaryngology,Page Path Begins: conexiant.com/otolaryngology
+,,Conexiant,Pediatrics,Pediatrics,Page Path Begins: conexiant.com/pediatrics
+,,Conexiant,Psychiatry,Psychiatry,Page Path Begins: conexiant.com/psychiatry
+,,Conexiant,Pulmonary,Pulmonary,Page Path Begins: conexiant.com/pulmonary
+,,Conexiant,Rheumatology,Rheumatology,Page Path Begins: conexiant.com/rheumatology
+,,Conexiant,Orthopedic Medicine,Orthopedic Medicine,Page Path Begins: conexiant.com/orthopedic-medicine
+,,Conexiant,Radiology,Radiology,Page Path Begins: conexiant.com/radiology
+,,Conexiant,Surgery,Surgery,Page Path Begins: conexiant.com/surgery
+,,Conexiant,Conexiant Other,Other,All conexiant.com traffic less traffic on individual subspecialties
+,,Vision,The New Optometrist,Optometry,Page Path Begins: conexiant.com/optometry/publications/the-new-optometrist  - On/after 5/1/25
+,,Dental - AEG,Conexiant Dental,Dental,Page Path Begins: conexiant.com/dental
+,,Vision,Conexiant Ophthalmology,Ophthalmology,Page Path Begins: conexiant.com/ophthalmology
+,,Vision,Conexiant Optometry,Optometry,Page Path Begins: conexiant.com/optometry -- but suppressing The New Optometrist Path
+,,Conexiant Europe,Conexiant Pathology,Pathology,Page Path Begins: conexiant.com/pathology
+,,Oncology,Conexiant Oncology,Oncology,Page Path Begins: conexiant.com/oncology
+JNCCN,197,Oncology,JNCCN,Oncology,
+JNCCN360,175,Oncology,JNCCN 360,Oncology,
+Advanced Practitioner (All Subdomains),191,Oncology,JADPRO,Oncology,
+OPH Vision Genius,249,Vision,Ophthalmology Vision Genius,Ophthalmology,
+ID - Inside Dentistry,230,Dental - AEG,Inside Dentistry,Dental,
+IDT - Inside Dental Technology,231,Dental - AEG,Inside Dental Technology,Dental,
+IDH - Inside Dental Hygiene,232,Dental - AEG,Inside Dental Hygiene,Dental,
+CDEWorld AEGIS,209,Dental - AEG,CDEWorld,Dental,
+CCED - Compendium Live,229,Dental - AEG,Compendium,Dental,
+[TAP] The ASCO Post,176,Oncology,ASCO Post,Oncology,
+TOP - The Ophthalmologist,244,Vision,The Ophthalmologist,Ophthalmology,
+Retinal Physician,188,Vision,Retinal Physician,Ophthalmology,
+Presbyopia Physician,187,Vision,Presbyopia Physician,Ophthalmology,
+Optometric Management,185,Vision,Optometric Management,Optometry,
+Ophthalmology Management,179,Vision,Ophthalmology Management,Ophthalmology,
+New Retinal Physician,184,Vision,New Retinal Physician,Ophthalmology,
+Glaucoma Physician,183,Vision,Glaucoma Physician,Ophthalmology,
+Eyecare Business,182,Vision,Eyecare Business,Optometry,
+CL Spectrum,180,Vision,Contact Lens Spectrum,Optometry,
+Corneal Physician,181,Vision,Corneal Physician,Ophthalmology,
+Ophthalmic Professional,186,Vision,Ophthalmic Professional,Ophthalmology,
+[ADA] ADA News,177,Dental - ADA,ADA News,Dental,
+TPO - The Pathologist,236,Conexiant Europe,The Pathologist,Pathology,
+TAS - The Analytical Scientist,242,Conexiant Europe,The Analytical Scientist,TBD - Multiple,
+TMM - The Medicine Maker,243,Conexiant Europe,The Medicine Maker,TBD - Multiple,

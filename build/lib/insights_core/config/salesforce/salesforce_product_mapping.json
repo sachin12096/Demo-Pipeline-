@@ -1,0 +1,49 @@
+{
+    "jobs": [
+        {
+            "source_dir": "/lakehouse/default/Files/data/salesforce-data/mapping-csv",
+            "target_table": "salesforce_product_mapping",
+            "merge_keys": [
+                "Id",
+                "Tx 1:  Sales Type",
+                "Tx 2: TBD",
+                "TX 3: Product Channel"
+            ],
+            "header": true,
+            "delimiter": ",",
+            "infer_schema": false,
+            "schema": [
+                {
+                    "name": "Id",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "tx_1_sales_type",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "tx_2_tbd",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "tx_3_product_channel",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "tx_4_product_name",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "name",
+                    "type": "string",
+                    "nullable": false
+                }
+            ]
+        }
+    ]
+}

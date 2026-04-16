@@ -1,0 +1,24 @@
+ga4_metrics_config:
+  base_metrics:
+    - screenPageViews
+    - totalUsers
+    - sessions
+    - averageSessionDuration
+    - userEngagementDuration
+    - engagedSessions
+    - bounceRate
+    - newUsers
+    - conversions
+    - totalRevenue
+
+  traffic_dimensions:
+    - sessionDefaultChannelGroup
+    - sessionSource
+    - sessionMedium
+
+  geo_device_dimensions:
+    - country
+    - region
+    - deviceCategory
+    - operatingSystem
+    - browser

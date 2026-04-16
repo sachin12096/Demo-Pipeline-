@@ -1,0 +1,8 @@
+setup.py
+marketo/__init__.py
+marketo/dashboard_extractor.py
+marketo_ingestion.egg-info/PKG-INFO
+marketo_ingestion.egg-info/SOURCES.txt
+marketo_ingestion.egg-info/dependency_links.txt
+marketo_ingestion.egg-info/requires.txt
+marketo_ingestion.egg-info/top_level.txt

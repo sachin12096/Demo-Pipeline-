@@ -1,0 +1,67 @@
+{
+  "warehouse_name": "insights360_prod_wh",
+  "source_table": "dbo.opportunity_link_table",
+  "jdbc_fetchsize": 10000,
+  "jdbc_predicate_slices": 0,
+  "targets": [
+    {
+      "name": "marketo",
+      "target_table": "salesforce_marketo_mapping",
+      "key_columns": [
+        "AppRowId"
+      ],
+      "status_column": "MarketoDataStatus",
+      "status_value": "Completed",
+      "select_map": {
+        "AppRowId": "AppRowId",
+        "opportunity_id": "OpportunityId",
+        "opportunity_lineitem_id": "LineItemId",
+        "marketo_email_id": "MarketoEmailId",
+        "marketo_click_url": "MarketoClickUrl"
+      },
+      "dedupe_order_by": [
+        "UpdatedAt DESC",
+        "CreatedAt DESC"
+      ]
+    },
+    {
+      "name": "gam",
+      "target_table": "salesforce_gam_mapping",
+      "key_columns": [
+        "AppRowId"
+      ],
+      "status_column": "GamDataStatus",
+      "status_value": "Completed",
+      "select_map": {
+        "AppRowId": "AppRowId",
+        "opportunity_id": "OpportunityId",
+        "opportunity_lineitem_id": "LineItemId",
+        "gam_lineitem_id": "gamLineitemId"
+      },
+      "dedupe_order_by": [
+        "UpdatedAt DESC",
+        "CreatedAt DESC"
+      ]
+    },
+    {
+      "name": "higherlogic",
+      "target_table": "salesforce_higherlogic_mapping",
+      "key_columns": [
+        "AppRowId"
+      ],
+      "status_column": "HigherLogicDataStatus",
+      "status_value": "Completed",
+      "select_map": {
+        "AppRowId": "AppRowId",
+        "opportunity_id": "OpportunityId",
+        "opportunity_lineItem_id": "LineItemId",
+        "higherlogic_email_id": "HigherLogicEmailId",
+        "higherlogic_click_url": "HigherLogicClickUrl"
+      },
+      "dedupe_order_by": [
+        "UpdatedAt DESC",
+        "CreatedAt DESC"
+      ]
+    }
+  ]
+}

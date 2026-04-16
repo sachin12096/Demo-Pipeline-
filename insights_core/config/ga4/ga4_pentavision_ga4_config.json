@@ -1,0 +1,64 @@
+{
+    "accounts": {
+        "PentaVision GA4": {
+            "account_id": "210497951",
+            "properties": {
+                "290262734": {
+                    "property_name": "RP - Retinal Physician",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Retinal Physician",
+                            "url_pattern": "",
+                            "measurement_id": "G-YCZGVTMCTL"
+                        }
+                    ]
+                },
+                "303241728": {
+                    "property_name": "PP - Presbyopia Physician",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Presbyopia Physician",
+                            "url_pattern": "",
+                            "measurement_id": "G-8M4W28XQ7X"
+                        }
+                    ]
+                },
+                "290283159": {
+                    "property_name": "OM - Optometric Management",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Optometric Management",
+                            "url_pattern": "",
+                            "measurement_id": "G-XG2MLNNKKC"
+                        }
+                    ]
+                },
+                "290319431": {
+                    "property_name": "OMD - Ophthalmology Management",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Ophthalmology Management",
+                            "url_pattern": "",
+                            "measurement_id": "G-Z2PGS50JXK"
+                        }
+                    ]
+                },
+                "297391996": {
+                    "property_name": "NRP - New Retinal Physician",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "New Retinal Physician",
+                            "url_pattern": "",
+                            "measurement_id": "G-JMW19STHH4"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

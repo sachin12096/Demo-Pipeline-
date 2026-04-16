@@ -1,0 +1,203 @@
+{
+    "accounts": {
+        "BroadcastMed - Publications - 01": {
+            "account_id": "271869928",
+            "properties": {
+                "435964913": {
+                    "property_name": "Conexiant",
+                    "publications": [
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Cardiology",
+                            "url_pattern": "conexiant.com/cardiology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Dermatology",
+                            "url_pattern": "conexiant.com/dermatology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Endocrinology",
+                            "url_pattern": "conexiant.com/endocrinology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Family Medicine",
+                            "url_pattern": "conexiant.com/family-medicine",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Infectious Disease",
+                            "url_pattern": "conexiant.com/infectious-disease",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Gastroenterology",
+                            "url_pattern": "conexiant.com/gastroenterology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Internal Medicine",
+                            "url_pattern": "conexiant.com/internal-medicine",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Neurology",
+                            "url_pattern": "conexiant.com/neurology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "OB/GYN",
+                            "url_pattern": "conexiant.com/obgyn",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Otolaryngology",
+                            "url_pattern": "conexiant.com/otolaryngology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Pediatrics",
+                            "url_pattern": "conexiant.com/pediatrics",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Psychiatry",
+                            "url_pattern": "conexiant.com/psychiatry",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Pulmonary",
+                            "url_pattern": "conexiant.com/pulmonary",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Rheumatology",
+                            "url_pattern": "conexiant.com/rheumatology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Orthopedic Medicine",
+                            "url_pattern": "conexiant.com/orthopedic-medicine",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Radiology",
+                            "url_pattern": "conexiant.com/radiology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Surgery",
+                            "url_pattern": "conexiant.com/surgery",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Vision",
+                            "publication": "The New Optometrist - On/after 5/1/25",
+                            "url_pattern": "conexiant.com/optometry/publications/the-new-optometrist",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Dental - AEG",
+                            "publication": "Conexiant Dental",
+                            "url_pattern": "conexiant.com/dental",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Conexiant Ophthalmology",
+                            "url_pattern": "conexiant.com/ophthalmology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Conexiant Optometry",
+                            "url_pattern": "conexiant.com/optometry",
+                            "suppress_url_pattern": "conexiant.com/optometry/publications/the-new-optometrist",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant Europe",
+                            "publication": "Conexiant Pathology",
+                            "url_pattern": "conexiant.com/pathology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "Conexiant Oncology",
+                            "url_pattern": "conexiant.com/oncology",
+                            "measurement_id": "G-DY206KJTNE"
+                        },
+                        {
+                            "business_unit": "Conexiant",
+                            "publication": "Other",
+                            "url_pattern": "__OTHER__",
+                            "measurement_id": "G-DY206KJTNE"
+                        }
+                    ]
+                },
+                "420434555": {
+                    "property_name": "The Dental Genius",
+                    "publications": [
+                        {
+                            "business_unit": "Dental - AEG",
+                            "publication": "Dental Genius",
+                            "url_pattern": "",
+                            "measurement_id": "G-487RFSVKK1"
+                        }
+                    ]
+                },
+                "387660031": {
+                    "property_name": "http://www.jnccn.org",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "JNCCN.org",
+                            "url_pattern": "",
+                            "measurement_id": "G-QRQ0P34FWV"
+                        }
+                    ]
+                },
+                "387639943": {
+                    "property_name": "JADPRO Website",
+                    "publications": [
+                        {
+                            "business_unit": "Oncology",
+                            "publication": "www.jadpro.com",
+                            "url_pattern": "",
+                            "measurement_id": "G-NH7D9046X6"
+                        }
+                    ]
+                },
+                "490955042": {
+                    "property_name": "Ophthalmology Vision Genius",
+                    "publications": [
+                        {
+                            "business_unit": "Vision",
+                            "publication": "Ophthalmology Vision Genius",
+                            "url_pattern": "",
+                            "measurement_id": "G-F9BH2ECVPF"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

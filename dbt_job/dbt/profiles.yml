@@ -1,0 +1,40 @@
+lakehouse:
+  target: silver
+  outputs:
+    silver:
+      type: spark
+      method: session
+      schema: "{{ env_var('DBT_SILVER_SCHEMA', 'silver_dev') }}"
+      host: NA
+    gold:
+      type: spark
+      method: session
+      schema: "{{ env_var('DBT_GOLD_SCHEMA', 'gold_dev') }}"
+      host: NA
+
+
+local:
+  target: silver
+  outputs:
+    silver:
+      type: fabricspark
+      method: livy
+      authentication: CLI
+      endpoint: https://api.fabric.microsoft.com/v1
+      workspaceid: decdc1ce-c164-4b27-a8ff-5388580f6071
+      lakehouseid: "5e4279ab-eb7f-46cb-9ba3-a572ec05ecc0"
+      lakehouse: "{{ env_var('DBT_SILVER_SCHEMA', 'silver_dev') }}"
+      schema: "{{ env_var('DBT_SILVER_SCHEMA', 'silver_dev') }}"
+      spark_config:
+        name: "fabric-spark-silver-dbt"
+    gold:
+      type: fabricspark
+      method: livy
+      authentication: CLI
+      endpoint: https://api.fabric.microsoft.com/v1
+      workspaceid: decdc1ce-c164-4b27-a8ff-5388580f6071
+      lakehouseid: e718f086-bdfd-4db5-befe-51b61a5c06da
+      lakehouse: "{{ env_var('DBT_GOLD_SCHEMA', 'gold_dev') }}"
+      schema: "{{ env_var('DBT_GOLD_SCHEMA', 'gold_dev') }}"
+      spark_config:
+        name: "fabric-spark-gold-dbt"

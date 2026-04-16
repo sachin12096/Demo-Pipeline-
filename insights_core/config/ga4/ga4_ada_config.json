@@ -1,0 +1,20 @@
+{
+    "accounts": {
+        "ADA": {
+            "account_id": "268162133",
+            "properties": {
+                "376116491": {
+                    "property_name": "Umbraco ADA News",
+                    "publications": [
+                        {
+                            "business_unit": "Dental - ADA",
+                            "publication": "adanews.ada.org",
+                            "url_pattern": "",
+                            "measurement_id": "G-77NQYLE8F9"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

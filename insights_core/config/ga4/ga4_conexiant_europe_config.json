@@ -1,0 +1,100 @@
+{
+    "accounts": {
+        "The Pathologist": {
+            "account_id": "54492616",
+            "properties": {
+                "347305008": {
+                    "property_name": "The Pathologist - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Conexiant Europe",
+                            "publication": "The Pathologist",
+                            "url_pattern": "",
+                            "measurement_id": "G-BCEC24J9BT"
+                        }
+                    ]
+                }
+            }
+        },
+        "The Analytical Scientist": {
+            "account_id": "37832667",
+            "properties": {
+                "347264679": {
+                    "property_name": "The Analytical Scientist - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Conexiant Europe",
+                            "publication": "The Analytical Scientist",
+                            "url_pattern": "",
+                            "measurement_id": "G-ZS7YGMKNF5"
+                        }
+                    ]
+                }
+            }
+        },
+        "The Medicine Maker": {
+            "account_id": "53133712",
+            "properties": {
+                "347282283": {
+                    "property_name": "The Medicine Maker - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Conexiant Europe",
+                            "publication": "The Medicine Maker",
+                            "url_pattern": "",
+                            "measurement_id": "G-Z5T441GYMP"
+                        }
+                    ]
+                }
+            }
+        },
+        "The Cannabis Scientist": {
+            "account_id": "136705646",
+            "properties": {
+                "346248432": {
+                    "property_name": "The Cannabis Scientist - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Conexiant Europe",
+                            "publication": "The Cannabis Scientist",
+                            "url_pattern": "",
+                            "measurement_id": "G-WW05P2P2LJ"
+                        }
+                    ]
+                }
+            }
+        },
+        "The Translational Scientist ": {
+            "account_id": "69565607",
+            "properties": {
+                "348115431": {
+                    "property_name": "The Translational Scientist - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Conexiant Europe",
+                            "publication": "The Translational Scientist",
+                            "url_pattern": "",
+                            "measurement_id": "G-R3CJ97W8X5"
+                        }
+                    ]
+                }
+            }
+        },
+        "ID Transmission": {
+            "account_id": "254967115",
+            "properties": {
+                "366769406": {
+                    "property_name": "ID Transmission - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Conexiant Europe",
+                            "publication": "ID Transmission",
+                            "url_pattern": "",
+                            "measurement_id": "G-XXTXVPMRHR"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

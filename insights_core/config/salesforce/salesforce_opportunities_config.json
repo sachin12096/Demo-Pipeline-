@@ -1,0 +1,202 @@
+{
+    "jobs": [
+        {
+            "source_dir": "/salesforce",
+            "name_prefix": "salesforce",
+            "date_format": "MMMMyyyy-MMMMyyyy",
+            "target_table": "salesforce_opportunities",
+            "merge_keys": [
+                "OpportunityID",
+                "ProductName",
+                "AdjRevenue"
+            ],
+            "processed_dir": "/salesforce/processed",
+            "historical_migration": false,
+            "header": true,
+            "delimiter": ",",
+            "infer_schema": false,
+            "schema": [
+                {
+                    "name": "OpportunityName",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "ProductName",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "SubProduct",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "OpportunityRecordType",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "RevenueStream",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "PharmaceuticalBrands",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "AccountName",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "AccountRecordType",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "CleanedAgencyCustomerName",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "Advertiser",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "CleanedAdvertiserName",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "GrossNet",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "AdjRevenue",
+                    "type": "double",
+                    "nullable": true
+                },
+                {
+                    "name": "TotalPriceCurrency",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "CurrencyAdjust",
+                    "type": "double",
+                    "nullable": true
+                },
+                {
+                    "name": "TotalPrice",
+                    "type": "double",
+                    "nullable": true
+                },
+                {
+                    "name": "Stage",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "AdvertiserName",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "OpportunityID",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "OpportunityCurrency",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "AmountConvertedCurrency",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "OpportunityAmountConvertedPotentialDuplicates",
+                    "type": "double",
+                    "nullable": true
+                },
+                {
+                    "name": "OpportunityOwner",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "IssueDate",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "ExecutionDate",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX1BusRelType",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX2Specialty",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX3ProdType",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX4ProdSubType",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX5ProdChan",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX6ProdGrp",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX7CleanProdNam",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "Tx71ProdSize",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "Tx72ProdLoc",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX73ProdSpecs",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "TX74ProdNotes",
+                    "type": "string",
+                    "nullable": true
+                }
+            ]
+        }
+    ]
+}

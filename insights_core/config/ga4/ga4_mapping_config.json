@@ -1,0 +1,68 @@
+{
+    "jobs": [
+        {
+            "source_dir": "/lakehouse/default/Files/data/ga4-data/mapping-csv",
+            "target_table": "ga4_bu_pub_brand_spec_mapping",
+            "merge_keys": [
+                "BU",
+                "PublicationBrand",
+                "Specialty"
+            ],
+            "header": true,
+            "delimiter": ",",
+            "infer_schema": false,
+            "schema": [
+                {
+                    "name": "AccountName",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "GA4AccountID",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "GA4PropertyID",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "GA4PropertyName",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "BU",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "PublicationBrand",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "Specialty",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "GA4MeasurementID",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "Notes",
+                    "type": "string",
+                    "nullable": true
+                },
+                {
+                    "name": "URL",
+                    "type": "string",
+                    "nullable": true
+                }
+            ]
+        }
+    ]
+}

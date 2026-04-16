@@ -1,0 +1,72 @@
+{
+    "jobs": [
+        {
+            "source_dir": "/linkdata/gam-salesforce/process",
+            "name_prefix": "gam-salesforce",
+            "date_format": "mm-dd-yyyy",
+            "target_table": "salesforce_gam_mapping",
+            "merge_keys": [
+                "opportunity_id", "opportunity_lineitem_id", "gam_lineitem_id"
+            ],
+            "processed_dir": "/linkdata/gam-salesforce/processed",
+            "historical_migration": false,
+            "header": true,
+            "delimiter": ",",
+            "infer_schema": false,
+            "schema": [
+                {
+                    "name": "opportunity_id",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "opportunity_lineitem_id",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "gam_lineitem_id",
+                    "type": "string",
+                    "nullable": false
+                }
+            ]
+        },
+        {
+            "source_dir": "/linkdata/marketo-salesforce/process",
+            "name_prefix": "marketo-salesforce",
+            "date_format": "mm-dd-yyyy",
+            "target_table": "marketo_salesforce_mapping",
+            "merge_keys": [
+                "opportunity_id", "opportunity_lineItem_id",
+                "marketo_email_id", "marketo_click_url"
+            ],
+            "processed_dir": "/linkdata/marketo-salesforce/processed",
+            "historical_migration": false,
+            "header": true,
+            "delimiter": ",",
+            "infer_schema": false,
+            "schema": [
+                {
+                    "name": "opportunity_id",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "opportunity_lineItem_id",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "marketo_email_id",
+                    "type": "string",
+                    "nullable": false
+                },
+                {
+                    "name": "marketo_click_url",
+                    "type": "string",
+                    "nullable": false
+                }
+            ]
+        }
+    ]
+}

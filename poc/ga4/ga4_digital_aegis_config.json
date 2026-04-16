@@ -1,0 +1,44 @@
+{
+    "accounts": {
+        "Digital AEGIS - Legacy": {
+            "account_id": "18037262",
+            "properties": {
+                "386901886": {
+                    "property_name": "Cross Domain Tracking Live - GA4",
+                    "publications": [
+                        {
+                            "business_unit": "Dental - AEG",
+                            "publication": "Inside Dentistry",
+                            "url_pattern": "insidedentistry.net",
+                            "measurement_id": "G-4CTM6J63R7"
+                        },
+                        {
+                            "business_unit": "Dental - AEG",
+                            "publication": "Inside Dental Technology",
+                            "url_pattern": "insidedentaltech.com",
+                            "measurement_id": "G-4CTM6J63R7"
+                        },
+                        {
+                            "business_unit": "Dental - AEG",
+                            "publication": "Inside Dental Hygiene",
+                            "url_pattern": "insidedentalhygiene.com",
+                            "measurement_id": "G-4CTM6J63R7"
+                        },
+                        {
+                            "business_unit": "Dental - AEG",
+                            "publication": "CDEWorld",
+                            "url_pattern": "cdeworld.com",
+                            "measurement_id": "G-4CTM6J63R7"
+                        },
+                                                {
+                            "business_unit": "Dental - AEG",
+                            "publication": "Compendium",
+                            "url_pattern": "compendiumlive.com",
+                            "measurement_id": "G-4CTM6J63R7"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

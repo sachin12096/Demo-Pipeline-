@@ -1,0 +1,6 @@
+ad_manager:
+  application_name: "Insights360 GAM Integration"
+  network_code: "56049762"
+  client_id: "652373898498-k1dahva6g709fafrdtc6bskt76dh5gsi.apps.googleusercontent.com"
+  client_secret: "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"
+  refresh_token: "1//05ms2WY6iGaryCgYIARAAGAUSNwF-L9Ir1BdmxMTNX3rVHAckO8n7cYX9s_3qaaHOimcSwDakHjTGcmK_8dBwCCqQFvZNIWmuyDA"
